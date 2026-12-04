@@ -64,18 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ValuEdge provides a hosted MCP server for self‑directed stock research, offering ticker lookup without sign‑in and a read‑only stock screener. Users can run valuation labs, track portfolios, set smart alerts, and integrate the platform with AI assistants like ChatGPT and Claude. The service includes OAuth‑protected access for deeper research and portfolio management, with usage limits defined in its pricing plans.
+ValuEdge provides a hosted MCP server enabling self-directed stock research, offering ticker lookup without sign‑in and advanced valuation tools via OAuth‑protected access. Users can explore intrinsic value, run portfolio tracking, set smart alerts, and integrate the platform with AI assistants like ChatGPT and Claude. The service includes a read‑only stock screener and detailed valuation labs, all accessible through a web terminal that consolidates brokers, holdings, dividends, and performance metrics into a unified investor dashboard.
 
-**Areas:** Valuation · Portfolio Tracking · Stock Screener
+**Areas:** valuation · portfolio analytics · stock screener
 
 ## ValuEdge on APIs.io
 
 Everything profiled for ValuEdge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/valuedge/](https://apis.io/providers/valuedge/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [ValuEdge MCP API](https://apis.io/apis/valuedge/valuedge-mcp-api/) — The Mcp API from ValuEdge, for mcp.
-- [ValuEdge .well Known API](https://apis.io/apis/valuedge/valuedge-well-known-api/) — The .well Known API from ValuEdge, for .well known.
+- [ValuEdge API](https://apis.io/apis/valuedge/valuedge-api/) — API providing MCP and stock data endpoints.
 
 ### Published properties
 
@@ -87,38 +86,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ValuEdge Agentic Access](https://apis.io/agentic-access/valuedge/valuedge-agentic-access/)
 
-#### JSON Schema (3)
-
-The data models the API reads and writes.
-
-- [McpReply](https://apis.io/schemas/valuedge/valuedge-mcp-reply/)
-- [McpRequest](https://apis.io/schemas/valuedge/valuedge-mcp-request/)
-- [ProtectedResourceMetadata](https://apis.io/schemas/valuedge/valuedge-protected-resource-metadata/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Valuedge Context](https://apis.io/jsonld/valuedge/valuedge-context/)
-
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [ValuEdge API Rules](https://apis.io/rules/valuedge/valuedge-rules/)
 
-#### Security (2)
+#### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [ValuEdge Authentication](https://apis.io/security/valuedge/valuedge-authentication/)
 - [ValuEdge Domain Security](https://apis.io/security/valuedge/valuedge-domain-security/)
-
-#### OAuth scopes (1)
-
-The permissions the API asks for.
-
-- [ValuEdge Scopes](https://apis.io/scopes/valuedge/valuedge-scopes/)
 
 #### Plans and pricing (2)
 
@@ -144,29 +122,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.7** — strong · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 32.5** — thin · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
 | Discoverability | 63.3 |
-| Contract quality | 63.8 |
-| Contract governance | 79.1 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 57.1 |
+| Developer ergonomics | 35.7 |
 | Access clarity | 48.5 |
 
-**Agent readiness 48.5** — agent-ready (gated down from agent-native)
+**Agent readiness 16.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
+| Spec Presence | — |
 | Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | negotiable (partial credit) |
+| Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | verified |
-| OpenAPI Examples | verified |
+| Error Semantics | — |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -174,19 +152,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | documented (partial credit) |
+| Delegated Identity | — |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/valuedge/](https://apis.io/providers/valuedge/).
 
